@@ -7,7 +7,7 @@
   <key>CFBundleExecutable</key>
   <string>AcArmSmp</string>
   <key>CFBundleIdentifier</key>
-  <string>com.a64core.driver.AcArmSmp</string>
+  <string>org.a64core.driver.AcArmSmp</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
@@ -23,13 +23,13 @@
     <key>AcArmSmp</key>
     <dict>
       <key>CFBundleIdentifier</key>
-      <string>com.a64core.driver.AcArmSmp</string>
+      <string>org.a64core.driver.AcArmSmp</string>
       <key>IOClass</key>
       <string>AcArmSmp</string>
       <key>IONameMatch</key>
       <string>a64core,arm-smp</string>
       <key>IOPersonalityPublisher</key>
-      <string>com.a64core.driver.AcArmSmp</string>
+      <string>org.a64core.driver.AcArmSmp</string>
       <key>IOProviderClass</key>
       <string>AppleARMIODevice</string>
     </dict>
